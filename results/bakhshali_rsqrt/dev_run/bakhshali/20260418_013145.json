@@ -1,0 +1,82 @@
+{
+  "hypothesis": "bakhshali_rsqrt",
+  "hypothesis_hash": "98976e58505de06b",
+  "variant": "bakhshali",
+  "split": "dev",
+  "timestamp": "2026-04-18T01:31:45.697746+00:00",
+  "equivalence_check": [
+    {
+      "prompt": "The capital of France is",
+      "max_abs_logit_diff": 0.0625,
+      "mean_kl": 5.0434104196028784e-05
+    },
+    {
+      "prompt": "Solve: 23 * 17 =",
+      "max_abs_logit_diff": 0.0625,
+      "mean_kl": 5.416671046987176e-05
+    },
+    {
+      "prompt": "def fibonacci(n):",
+      "max_abs_logit_diff": 0.03125,
+      "mean_kl": 2.464930912537966e-05
+    },
+    {
+      "prompt": "Once upon a time",
+      "max_abs_logit_diff": 0.0625,
+      "mean_kl": 1.3283322005008813e-05
+    },
+    {
+      "prompt": "In the year 2024,",
+      "max_abs_logit_diff": 0.0625,
+      "mean_kl": 5.319719639373943e-05
+    }
+  ],
+  "benchmarks": {
+    "mmlu": {
+      "score": 0.64,
+      "n_samples": 50,
+      "elapsed_sec": 17.969639539718628,
+      "noise_floor_mean": 0.64,
+      "noise_floor_ci95": 0.0,
+      "deviation_from_baseline": 0.0,
+      "within_noise_ci": true
+    },
+    "gsm8k": {
+      "score": 0.86,
+      "n_samples": 50,
+      "elapsed_sec": 1191.308189868927,
+      "noise_floor_mean": 0.86,
+      "noise_floor_ci95": 0.0,
+      "deviation_from_baseline": 0.0,
+      "within_noise_ci": true
+    },
+    "humaneval": {
+      "score": 0.7,
+      "n_samples": 50,
+      "elapsed_sec": 831.0590522289276,
+      "noise_floor_mean": 0.7,
+      "noise_floor_ci95": 0.0,
+      "deviation_from_baseline": 0.0,
+      "within_noise_ci": true
+    },
+    "hellaswag": {
+      "score": 0.76,
+      "n_samples": 50,
+      "elapsed_sec": 36.05858325958252,
+      "noise_floor_mean": 0.76,
+      "noise_floor_ci95": 0.0,
+      "deviation_from_baseline": 0.0,
+      "within_noise_ci": true
+    },
+    "ifeval": {
+      "score": 0.96,
+      "n_samples": 50,
+      "elapsed_sec": 1914.482029914856,
+      "noise_floor_mean": 0.96,
+      "noise_floor_ci95": 0.0,
+      "deviation_from_baseline": 0.0,
+      "within_noise_ci": true
+    }
+  },
+  "total_elapsed_sec": 3990.8778309822083
+}

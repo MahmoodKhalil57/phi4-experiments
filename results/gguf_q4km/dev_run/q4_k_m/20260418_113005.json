@@ -1,0 +1,32 @@
+{
+  "hypothesis": "gguf_q4km",
+  "hypothesis_hash": "c108ead52217788e",
+  "gguf_repo": "MaziyarPanahi/Phi-4-mini-instruct-GGUF",
+  "gguf_file": "Phi-4-mini-instruct.Q4_K_M.gguf",
+  "variant_tag": "q4_k_m",
+  "file_size_gib": 2.3207390904426575,
+  "split": "dev",
+  "timestamp": "2026-04-18T11:30:05.284139+00:00",
+  "n_gpu_layers": -1,
+  "n_ctx": 4096,
+  "load_elapsed_sec": 1.4691431522369385,
+  "benchmarks": {
+    "mmlu": {
+      "score": 0.8,
+      "n_samples": 5,
+      "elapsed_sec": 0.5070281028747559,
+      "baseline_mean": 0.64,
+      "deviation": 0.16000000000000003,
+      "abs_deviation": 0.16000000000000003
+    },
+    "hellaswag": {
+      "score": 1.0,
+      "n_samples": 5,
+      "elapsed_sec": 24.12228751182556,
+      "baseline_mean": 0.76,
+      "deviation": 0.24,
+      "abs_deviation": 0.24
+    }
+  },
+  "total_elapsed_sec": 24.629489421844482
+}

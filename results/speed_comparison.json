@@ -1,0 +1,72 @@
+{
+  "fp16_hf": {
+    "mode": "fp16_hf",
+    "load_sec": 6.230280160903931,
+    "vram_after_load_gib": 7.145148277282715,
+    "nvsmi_after_load_mib": 7473,
+    "per_prompt": [
+      {
+        "label": "short",
+        "n_prompt_tokens": 10,
+        "n_gen_tokens": 256,
+        "prefill_ttft_sec": 0.48104095458984375,
+        "gen_sec": 10.158358097076416,
+        "tok_per_s": 25.200922979243764,
+        "peak_vram_gib": 7.192286968231201
+      },
+      {
+        "label": "medium",
+        "n_prompt_tokens": 17,
+        "n_gen_tokens": 256,
+        "prefill_ttft_sec": 0.06118202209472656,
+        "gen_sec": 10.29913592338562,
+        "tok_per_s": 24.856454163180466,
+        "peak_vram_gib": 7.1966071128845215
+      },
+      {
+        "label": "long",
+        "n_prompt_tokens": 33,
+        "n_gen_tokens": 256,
+        "prefill_ttft_sec": 0.05739259719848633,
+        "gen_sec": 10.728609323501587,
+        "tok_per_s": 23.861433693854284,
+        "peak_vram_gib": 7.206485271453857
+      }
+    ]
+  },
+  "q6k_llamacpp": {
+    "mode": "q6k_llamacpp",
+    "load_sec": 3.653858184814453,
+    "nvsmi_after_load_mib": 4063,
+    "per_prompt": [
+      {
+        "label": "short",
+        "n_prompt_tokens": 10,
+        "n_gen_tokens": 67,
+        "prefill_ttft_sec": 0.08199715614318848,
+        "gen_sec": 1.195255994796753,
+        "tok_per_s": 56.05493742902582,
+        "nvsmi_peak_mib": 4083
+      },
+      {
+        "label": "medium",
+        "n_prompt_tokens": 17,
+        "n_gen_tokens": 67,
+        "prefill_ttft_sec": 0.02440333366394043,
+        "gen_sec": 1.1653163433074951,
+        "tok_per_s": 57.49511742865906,
+        "nvsmi_peak_mib": 4083
+      },
+      {
+        "label": "long",
+        "n_prompt_tokens": 33,
+        "n_gen_tokens": 256,
+        "prefill_ttft_sec": 0.13507533073425293,
+        "gen_sec": 4.457674026489258,
+        "tok_per_s": 57.42905346571934,
+        "nvsmi_peak_mib": 4097
+      }
+    ],
+    "note": "measured in a fresh Python process; the co-process run right after fp16 HF was polluted by a lingering CUDA context (~2 tok/s). always run llama.cpp in a fresh process after any torch-cuda work."
+  }
+}

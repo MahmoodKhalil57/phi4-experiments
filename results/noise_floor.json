@@ -1,0 +1,62 @@
+{
+  "mmlu": {
+    "n_runs": 2,
+    "n_samples": 50,
+    "scores": [
+      0.64,
+      0.64
+    ],
+    "mean": 0.64,
+    "stdev": 0.0,
+    "ci95_halfwidth": 0.0,
+    "latency_mean_sec": 13.88756537437439
+  },
+  "gsm8k": {
+    "n_runs": 2,
+    "n_samples": 50,
+    "scores": [
+      0.86,
+      0.86
+    ],
+    "mean": 0.86,
+    "stdev": 0.0,
+    "ci95_halfwidth": 0.0,
+    "latency_mean_sec": 641.1354734897614
+  },
+  "humaneval": {
+    "n_runs": 2,
+    "n_samples": 50,
+    "scores": [
+      0.7,
+      0.7
+    ],
+    "mean": 0.7,
+    "stdev": 0.0,
+    "ci95_halfwidth": 0.0,
+    "latency_mean_sec": 620.8932720422745
+  },
+  "hellaswag": {
+    "n_runs": 2,
+    "n_samples": 50,
+    "scores": [
+      0.76,
+      0.76
+    ],
+    "mean": 0.76,
+    "stdev": 0.0,
+    "ci95_halfwidth": 0.0,
+    "latency_mean_sec": 29.51830518245697
+  },
+  "ifeval": {
+    "n_runs": 2,
+    "n_samples": 50,
+    "scores": [
+      0.96,
+      0.96
+    ],
+    "mean": 0.96,
+    "stdev": 0.0,
+    "ci95_halfwidth": 0.0,
+    "latency_mean_sec": 1777.004970908165
+  }
+}

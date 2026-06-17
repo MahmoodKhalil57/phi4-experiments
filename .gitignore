@@ -1,0 +1,86 @@
+# ── Python ───────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+*.egg
+
+# ── Virtual environments ─────────────────────────────────────────────
+.venv/
+venv/
+env/
+.env
+.env.local
+.envrc
+
+# ── Testing / coverage ───────────────────────────────────────────────
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.tox/
+coverage.xml
+*.cover
+
+# ── Jupyter / IPython ────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Model artifacts (too large to commit) ────────────────────────────
+# Downloaded model weights live in HF cache by default (~/.cache/huggingface/).
+# If anyone drops them into the repo, don't commit.
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+models/
+checkpoints/
+downloads/*
+!downloads/.gitkeep
+
+# ── Benchmark / working data too large to commit ─────────────────────
+# The frozen splits in protocol/ ARE committed (they're the integrity anchor).
+# The per-run benchmark JSONs in results/ ARE committed (hypothesis evidence).
+# But anything ad-hoc lands here:
+benchmarks/*
+!benchmarks/.gitkeep
+*.parquet
+*.arrow
+
+# ── Logs and scratch output ──────────────────────────────────────────
+*.log
+logs/
+scratch/
+tmp/
+.tmp/
+
+# ── OS / editor cruft ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# ── Secrets / credentials ────────────────────────────────────────────
+*.pem
+*.key
+*.crt
+.secrets/
+secrets.json
+credentials.json
+
+# ── Build / packaging ────────────────────────────────────────────────
+build/
+dist/
+*.whl

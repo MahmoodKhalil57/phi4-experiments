@@ -1,0 +1,82 @@
+{
+  "hypothesis": "bakhshali_rsqrt",
+  "hypothesis_hash": "98976e58505de06b",
+  "variant": "bakhshali",
+  "split": "dev",
+  "timestamp": "2026-04-18T00:23:27.890894+00:00",
+  "equivalence_check": [
+    {
+      "prompt": "The capital of France is",
+      "max_abs_logit_diff": 0.0625,
+      "mean_kl": 5.0434104196028784e-05
+    },
+    {
+      "prompt": "Solve: 23 * 17 =",
+      "max_abs_logit_diff": 0.0625,
+      "mean_kl": 5.416671046987176e-05
+    },
+    {
+      "prompt": "def fibonacci(n):",
+      "max_abs_logit_diff": 0.03125,
+      "mean_kl": 2.464930912537966e-05
+    },
+    {
+      "prompt": "Once upon a time",
+      "max_abs_logit_diff": 0.0625,
+      "mean_kl": 1.3283322005008813e-05
+    },
+    {
+      "prompt": "In the year 2024,",
+      "max_abs_logit_diff": 0.0625,
+      "mean_kl": 5.319719639373943e-05
+    }
+  ],
+  "benchmarks": {
+    "mmlu": {
+      "score": 0.65,
+      "n_samples": 20,
+      "elapsed_sec": 20.544008016586304,
+      "noise_floor_mean": 0.64,
+      "noise_floor_ci95": 0.0,
+      "deviation_from_baseline": 0.010000000000000009,
+      "within_noise_ci": false
+    },
+    "gsm8k": {
+      "score": 0.9,
+      "n_samples": 20,
+      "elapsed_sec": 472.91604709625244,
+      "noise_floor_mean": 0.86,
+      "noise_floor_ci95": 0.0,
+      "deviation_from_baseline": 0.040000000000000036,
+      "within_noise_ci": false
+    },
+    "humaneval": {
+      "score": 0.8,
+      "n_samples": 20,
+      "elapsed_sec": 303.1867709159851,
+      "noise_floor_mean": 0.7,
+      "noise_floor_ci95": 0.0,
+      "deviation_from_baseline": 0.10000000000000009,
+      "within_noise_ci": false
+    },
+    "hellaswag": {
+      "score": 0.8,
+      "n_samples": 20,
+      "elapsed_sec": 14.179582118988037,
+      "noise_floor_mean": 0.76,
+      "noise_floor_ci95": 0.0,
+      "deviation_from_baseline": 0.040000000000000036,
+      "within_noise_ci": false
+    },
+    "ifeval": {
+      "score": 0.95,
+      "n_samples": 20,
+      "elapsed_sec": 748.2694268226624,
+      "noise_floor_mean": 0.96,
+      "noise_floor_ci95": 0.0,
+      "deviation_from_baseline": -0.010000000000000009,
+      "within_noise_ci": false
+    }
+  },
+  "total_elapsed_sec": 1559.0962662696838
+}

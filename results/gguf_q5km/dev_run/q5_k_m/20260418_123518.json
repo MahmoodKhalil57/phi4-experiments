@@ -1,0 +1,56 @@
+{
+  "hypothesis": "gguf_q5km",
+  "hypothesis_hash": "105b625aa8ae2b83",
+  "gguf_repo": "MaziyarPanahi/Phi-4-mini-instruct-GGUF",
+  "gguf_file": "Phi-4-mini-instruct.Q5_K_M.gguf",
+  "variant_tag": "q5_k_m",
+  "file_size_gib": 2.6525261998176575,
+  "split": "dev",
+  "timestamp": "2026-04-18T12:35:18.284196+00:00",
+  "n_gpu_layers": -1,
+  "n_ctx": 4096,
+  "load_elapsed_sec": 4.310292720794678,
+  "benchmarks": {
+    "mmlu": {
+      "score": 0.62,
+      "n_samples": 50,
+      "elapsed_sec": 3.5277209281921387,
+      "baseline_mean": 0.64,
+      "deviation": -0.020000000000000018,
+      "abs_deviation": 0.020000000000000018
+    },
+    "gsm8k": {
+      "score": 0.9,
+      "n_samples": 50,
+      "elapsed_sec": 168.88000655174255,
+      "baseline_mean": 0.86,
+      "deviation": 0.040000000000000036,
+      "abs_deviation": 0.040000000000000036
+    },
+    "humaneval": {
+      "score": 0.64,
+      "n_samples": 50,
+      "elapsed_sec": 180.8786644935608,
+      "baseline_mean": 0.7,
+      "deviation": -0.05999999999999994,
+      "abs_deviation": 0.05999999999999994
+    },
+    "hellaswag": {
+      "score": 0.76,
+      "n_samples": 50,
+      "elapsed_sec": 256.22981572151184,
+      "baseline_mean": 0.76,
+      "deviation": 0.0,
+      "abs_deviation": 0.0
+    },
+    "ifeval": {
+      "score": 0.98,
+      "n_samples": 50,
+      "elapsed_sec": 175.89157152175903,
+      "baseline_mean": 0.96,
+      "deviation": 0.020000000000000018,
+      "abs_deviation": 0.020000000000000018
+    }
+  },
+  "total_elapsed_sec": 785.4081735610962
+}

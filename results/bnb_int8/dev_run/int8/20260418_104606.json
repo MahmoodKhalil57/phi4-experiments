@@ -1,0 +1,52 @@
+{
+  "hypothesis": "bnb_int8",
+  "hypothesis_hash": "92be3fe7752b2687",
+  "quantization": "int8",
+  "split": "dev",
+  "timestamp": "2026-04-18T10:46:06.055858+00:00",
+  "vram_gib": 4.148444175720215,
+  "load_elapsed_sec": 9.936049222946167,
+  "benchmarks": {
+    "mmlu": {
+      "score": 0.66,
+      "n_samples": 50,
+      "elapsed_sec": 24.818679332733154,
+      "baseline_mean": 0.64,
+      "deviation": 0.020000000000000018,
+      "abs_deviation": 0.020000000000000018
+    },
+    "gsm8k": {
+      "score": 0.84,
+      "n_samples": 50,
+      "elapsed_sec": 1384.5992319583893,
+      "baseline_mean": 0.86,
+      "deviation": -0.020000000000000018,
+      "abs_deviation": 0.020000000000000018
+    },
+    "humaneval": {
+      "score": 0.64,
+      "n_samples": 50,
+      "elapsed_sec": 1063.4710807800293,
+      "baseline_mean": 0.7,
+      "deviation": -0.05999999999999994,
+      "abs_deviation": 0.05999999999999994
+    },
+    "hellaswag": {
+      "score": 0.76,
+      "n_samples": 50,
+      "elapsed_sec": 25.02469801902771,
+      "baseline_mean": 0.76,
+      "deviation": 0.0,
+      "abs_deviation": 0.0
+    },
+    "ifeval": {
+      "score": 0.94,
+      "n_samples": 50,
+      "elapsed_sec": 2124.3387904167175,
+      "baseline_mean": 0.96,
+      "deviation": -0.020000000000000018,
+      "abs_deviation": 0.020000000000000018
+    }
+  },
+  "total_elapsed_sec": 4622.253941774368
+}

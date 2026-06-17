@@ -1,0 +1,28 @@
+{
+  "hypothesis": "bnb_int8",
+  "hypothesis_hash": "92be3fe7752b2687",
+  "quantization": "int8",
+  "split": "dev",
+  "timestamp": "2026-04-18T09:28:31.986945+00:00",
+  "vram_gib": 4.148444175720215,
+  "load_elapsed_sec": 10.542577743530273,
+  "benchmarks": {
+    "mmlu": {
+      "score": 0.8,
+      "n_samples": 5,
+      "elapsed_sec": 2.4833052158355713,
+      "baseline_mean": 0.64,
+      "deviation": 0.16000000000000003,
+      "abs_deviation": 0.16000000000000003
+    },
+    "hellaswag": {
+      "score": 1.0,
+      "n_samples": 5,
+      "elapsed_sec": 2.1330130100250244,
+      "baseline_mean": 0.76,
+      "deviation": 0.24,
+      "abs_deviation": 0.24
+    }
+  },
+  "total_elapsed_sec": 4.616474866867065
+}
